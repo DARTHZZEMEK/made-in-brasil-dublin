@@ -607,7 +607,7 @@ export default function App() {
           {BUSINESS.address} · {BUSINESS.hoursText}
         </p>
         <p className="mt-2 opacity-75">
-          Unofficial demo · indicative prices · test orders do not reach the business.
+          Unofficial demo · indicative prices · test orders do not reach the business. <a className="underline" href="/creditos.html">Photo credits</a>
         </p>
       </footer>
 
